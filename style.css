@@ -1,0 +1,264 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: "Solway", serif;
+}
+
+nav {
+    margin-left: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav>img {
+    height: 150px;
+}
+
+nav li {
+    display: inline;
+    margin-right: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* PSEUDO CLASS */
+nav a:hover {
+    color: red;
+    text-decoration: underline;
+}
+
+/* reduced height 100vh to 70 vh to avoid photo size reducing */
+#home {
+    /* margin: top right bottom left */
+    margin: 100px 0px 0px 100px;
+    position: relative;
+    height: 70vh;
+}
+
+.home-contents h1 {
+    font-family: "Pacifico", cursive;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.home-contents {
+    width: 21%;
+}
+
+.home-contents p {
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+.home-contents a {
+    text-decoration: none;
+    background-color: black;
+    padding: 10px;
+    color: wheat;
+    border-radius: 7px;
+}
+
+.secondname {
+    color: rgb(197, 197, 17);
+    font-family: "Pacifico", cursive;
+}
+
+.home-images {
+    width: 50%;
+    height: 73vh;
+    position: absolute;
+    right: 0px;
+    top: -100px;
+}
+
+.images {
+    position: absolute;
+    height: 100%;
+    top: 0;
+    left: 0;
+    transition: left 2s, top 3s;
+}
+
+.home-images:hover #girl {
+    left: -90px;
+}
+
+.home-images:hover #shape {
+    top: -80px;
+}
+
+#about {
+    margin-left: 100px;
+}
+
+.main-head {
+    text-align: center;
+}
+
+.sub-head {
+    text-align: center;
+    color: green;
+}
+
+.about-container {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 100px;
+    align-items: center;
+}
+
+.about-image img {
+    width: 80%;
+}
+
+.about-content {
+    align-items: center;
+}
+
+.about-content p {
+    text-align: justify;
+    font-size: large;
+    margin-bottom: 10px;
+    width: 80%;
+}
+
+.about-container li {
+    list-style: none;
+    font-size: large;
+
+}
+
+.about-content li {
+    margin-top: 10px;
+}
+
+#skills {
+    margin-left: 100px;
+    margin-top: 100px;
+    margin-right: 100px;
+}
+
+.skills-container {
+    margin-top: 120px;
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 100px;
+    align-items: center;
+}
+
+.bars {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.base-bar {
+    background-color: black;
+    height: 0.7rem;
+    width: 100%;
+    border-radius: 20px;
+    position: absolute;
+    top: 30px;
+}
+
+.html-bar {
+    background-color: orange;
+    width: 87%;
+    position: absolute;
+}
+
+.css-bar {
+    background-color: orange;
+    width: 79%;
+    position: absolute;
+}
+
+.js-bar {
+    background-color: orange;
+    width: 85%;
+    position: absolute;
+}
+
+#contact {
+    margin-left: 100px;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.contact-container i {
+    font-size: 35px;
+}
+
+.icons-container {
+    padding: 15px;
+}
+
+.icons-container a {
+    color: black;
+}
+
+@keyframes rotate {
+    0% {
+        transform: rotate(30deg);
+    }
+
+    25% {
+        transform: rotate(-30deg);
+    }
+
+    50% {
+        transform: rotate(30deg);
+    }
+
+    75% {
+        transform: rotate(-30deg);
+    }
+
+    100% {
+        transform: rotate(30deg);
+    }
+}
+
+.icons-container:hover {
+    background-image: linear-gradient(to right, blue, violet);
+     border-radius: 50%;
+}
+
+.icons-container:hover i {
+    color: white;
+    border-radius: 50%;
+    animation: rotate 5s;
+}
+footer p{
+    text-align: center;
+    font-weight: 600;
+    margin-top: 70px;
+}
+
+footer div{
+    float: right;
+    margin-right: 50px;
+    padding-top: 50px;
+}
+html{
+    scroll-behavior: smooth;
+}
+::-webkit-scrollbar{
+    width: 10px;
+}
+::-webkit-scrollbar-track{
+    background-color: black;
+}
+::-webkit-scrollbar-thumb{
+    background-color: rgb(181, 181, 69);
+}
